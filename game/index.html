@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garuda FC vs Komodo United — a 2-minute soccer match</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="wrap">
+  <h1>Garuda FC <span class="vs">vs</span> Komodo United</h1>
+  <p class="tagline">A two-minute match. First whistle to full time — pass, shoot, and beat the keeper.</p>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div class="controls">
+    <span><b>WASD / Arrows</b> move</span>
+    <span><b>Shift</b> sprint (drains stamina)</span>
+    <span><b>Space</b> pass</span>
+    <span><b>X</b> shoot</span>
+    <span><b>Click</b> shoot at cursor</span>
+    <span><b>R</b> restart</span>
+    <span><b>M</b> mute</span>
+  </div>
+  <p class="note">You control Garuda FC (red). The gold ring marks your player — it follows the ball,
+  so pass and move into space. Two minutes on the clock; the team ahead at full time wins.</p>
+  <pre id="selftest" hidden></pre>
+</main>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
